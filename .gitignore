@@ -1,0 +1,6 @@
+mdc
+build/
+*.o
+*.html
+!docs/*.html
+.DS_Store
